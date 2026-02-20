@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Urgent</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #f4f6f8;
+        color: #333;
+    }
+
+    header {
+        background: #c62828;
+        color: white;
+        text-align: center;
+        padding: 30px 20px;
+    }
+
+    .container {
+        max-width: 800px;
+        margin: 30px auto;
+        background: white;
+        border-radius: 10px;
+        padding: 25px;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    .patient-section {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        align-items: center;
+    }
+
+    .patient-photo {
+        flex: 1;
+        min-width: 220px;
+        text-align: center;
+    }
+
+    .patient-photo img {
+        width: 100%;
+        max-width: 250px;
+        border-radius: 10px;
+    }
+
+    .patient-details {
+        flex: 2;
+        min-width: 250px;
+    }
+
+    .patient-details h2 {
+        margin-top: 0;
+        color: #c62828;
+    }
+
+    .donation-box {
+        text-align: center;
+        margin-top: 30px;
+        padding: 20px;
+        background: #fff3f3;
+        border-radius: 10px;
+    }
+
+    .donation-box img {
+        width: 200px;
+        margin: 15px 0;
+    }
+
+    .footer {
+        text-align: center;
+        font-size: 14px;
+        margin-top: 20px;
+        color: #777;
+    }
+
+    @media (max-width: 600px) {
+        .patient-section {
+            flex-direction: column;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>EMERGENCY!</h1>
+    <p>Your support can save this old lady❤️</p>
+</header>
+
+<div class="container">
+
+    <div class="patient-section">
+        
+        <div class="patient-photo">
+            <!-- Replace with patient image -->
+            <img src="Revathi img.jpeg" alt="Patient Photo">
+        </div>
+
+        <div class="patient-details">
+            <h2>Patient Details</h2>
+            <p><strong>Name:</strong> Revathi K</p>
+            <p><strong>Age:</strong> 41</p>
+            <p><strong>Condition:</strong> Piles Surgery (STAGE 4)</p>
+            <p><strong>Hospital:</strong> Appollo HealthCare Hospital</p>
+            <p><strong>Required Amount:</strong> 10 Lakhs</p>
+            <p><strong>Contact Number:</strong> 8668052704</p>
+            <h4>This is message is from her elder son...Please save my piles mom...</h4>
+            <p>Please support the treatment by donating through the QR code below.</p>
+        </div>
+
+    </div>
+
+    <div class="donation-box">
+        <h2>Scan to Donate</h2>
+
+        <!-- Replace with QR code image -->
+        <img src="QR code.jpeg" alt="Donation QR Code">
+
+        <p>Scan this QR code using any payment app.</p>
+    </div>
+
+    <div class="footer">
+        Thank you for your kindness 🙏
+    </div>
+
+</div>
+
+</body>
+</html>
